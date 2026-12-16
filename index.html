@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StayEasy | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+
+
+  <link rel="stylesheet" href="assets/styles/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark ">
+    <div class="container-fluid">
+      <a class="navbar-brand logo" href="index.html">
+        StayEasy<span>.</span>
+      </a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+        aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+
+      <div class="collapse navbar-collapse nav-neghbour" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          <a class="nav-link" href="hotels.html">Hotels</a>
+          <a class="nav-link" href="about.html">About Us</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="nav-link" href="bookings.html">My Bookings</a>
+          <a class="btn btn-light" href="signin.html">Sign In</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div id="hero-section">
+    <div class="conatiner" style="background-color:transparent;">
+      <h1>Book Hotels For Your Next Trip</h1>
+      <p class="hero-subtitle">Handpicked stays, unforgettable destinations — all in one place.</p>
+    </div>
+
+    <div class="search-box">
+      <form action="">
+        <div class="row">
+
+
+          <div class="col-md-3 dropdown">
+            <button class="destination-btn dropdown-toggle" type="button" id="destinationDropdown"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Destination
+            </button>
+
+            <ul class="dropdown-menu destination-menu">
+              <li><a class="dropdown-item" href="destination.html?city=paris" data-city="paris">Paris</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=london" data-city="london">London</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=tokyo" data-city="tokyo">Tokyo</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=amsterdam" data-city="amsterdam">Amsterdam</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=dubai" data-city="dubai">Dubai</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=bangkok" data-city="bangkok">Bangkok</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=bali" data-city="bali">Bali</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=maldives" data-city="maldives">Maldives</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=switzerland" data-city="switzerland">Switzerland</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=ibiza" data-city="ibiza">Ibiza</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=seychelles" data-city="seychelles">Seychelles & Mauritius</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=ho-chi-minh" data-city="ho-chi-minh">Ho Chi Minh City</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=phuket" data-city="phuket">Phuket</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=krabi" data-city="krabi">Krabi</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=langkawi" data-city="langkawi">Langkawi</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=turkey" data-city="turkey">Turkey</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=goa" data-city="goa">Goa</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=jaipur" data-city="jaipur">Jaipur</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=agra" data-city="agra">Agra</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=delhi" data-city="delhi">Delhi</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=mumbai" data-city="mumbai">Mumbai</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=hyderabad" data-city="hyderabad">Hyderabad</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=kashmir" data-city="kashmir">Kashmir</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=shimla" data-city="shimla">Shimla</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=manali" data-city="manali">Manali</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=ooty" data-city="ooty">Ooty</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=mysore" data-city="mysore">Mysore</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=udaipur" data-city="udaipur">Udaipur</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=jodhpur" data-city="jodhpur">Jodhpur</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=chandigarh" data-city="chandigarh">Chandigarh</a></li>
+              <li><a class="dropdown-item" href="destination.html?city=abu-dhabi" data-city="abu-dhabi">Abu Dhabi</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-3 search-field">
+            <label for="checkin-date" class="form-label">Check-in Date</label>
+            <input type="date" class="form-control " id="checkin-date" placeholder="Check-in Date">
+          </div>
+
+          <div class="col-md-3 search-field">
+            <label for="checkout-date" class="form-label">Check-out Date</label>
+            <input type="date" class="form-control" id="checkout-date" placeholder="Check-out Date">
+          </div>
+          <div class="col-md-3">
+            <button type="submit" class="btn btn-primary w-100 search-btn">Search</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- Hero stats -->
+    <div class="hero-stats">
+      <div class="stat-item">
+        <strong>500+</strong>
+        <span>Hotels</span>
+      </div>
+      <div class="stat-item">
+        <strong>120+</strong>
+        <span>Destinations</span>
+      </div>
+      <div class="stat-item">
+        <strong>50K+</strong>
+        <span>Happy Travelers</span>
+      </div>
+      <div class="stat-item">
+        <strong>4.8<span class="star">★</span></strong>
+        <span>Average Rating</span>
+      </div>
+    </div>
+
+    <hr class="first-hr">
+
+    <div class="suggest-destinations">
+      <div class="suggest-one">
+        <h4>Beach Destinations</h4>
+        <hr>
+        <div class=" row g-4 suggest-one-destinations">
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/maldivesandlakshdeep.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Maldives & Lakshadweep</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/phuketsuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Phuket</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/seycehellssuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Seychelles & Mauritius</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <hr class="second-hr">
+
+      <div class="suggest-one">
+        <h4>Stay Like Royal </h4>
+        <hr>
+        <div class=" row g-4 suggest-one-destinations">
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/jodhpursuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Jodhpur</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/udaipursuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Udaipur</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/abudhabisuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Abu Dhabi</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <hr class="second-hr">
+
+
+      <div class="suggest-one">
+        <h4>Party Destinations</h4>
+        <hr>
+        <div class=" row g-4 suggest-one-destinations">
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/goasuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Goa</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/ibizasuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Ibiza</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/bangkoksuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Bangkok</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <hr class="second-hr">
+
+
+      <div class="suggest-one">
+        <h4>Weekend Getaways</h4>
+        <hr>
+        <div class=" row g-4 suggest-one-destinations">
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/mysooresuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Mysore</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/ootysuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Ooty</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 card-container">
+            <div class="card h-100 shadow-sm border-0 overflow-hidden package-card">
+              <img src="assets/images/chandigarhsuggest.png" class="card-img-top" style="height: 220px; object-fit: cover;"
+                alt="Goa">
+              <div class="card-body d-flex flex-column">
+
+                <h5 class="card-title fw-bold">Chandigarh</h5>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+
+
+
+
+    </div>
+
+    <hr class="first-hr">
+    <div class="popular-destination">
+      <div class="popular-destination-heading">
+        <h4>Popular Destinations</h4>
+        <hr>
+        <p>We have selected some best locations around the world for you.</p>
+
+      </div>
+      <div class="destination-a">
+        <div class="left-boxes">
+          <div class="hotel-card">
+            <img src="assets/images/ho-chi-minhh.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Ho Chi Minh City</h5>
+              <p> The vibrant city and its rich culture.</p>
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <img src="assets/images/paris.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Paris</h5>
+              <p> The City of Light.</p>
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <img src="assets/images/maldives.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Maldives</h5>
+              <p>Experience the crystal-clear waters and luxury resorts.</p>
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <img src="assets/images/krabi.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Krabi</h5>
+              <p> The beautiful beaches.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="right-box hotel-card">
+          <img src="assets/images/mumabi-night.png" alt="Hotel 1">
+          <div class="hotel-card-content">
+            <h5>Mumbai</h5>
+            <p> The vibrant city .</p>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="destination-a">
+        <div class="right-box hotel-card">
+          <img src="assets/images/kashmir.png" alt="Hotel 1">
+          <div class="hotel-card-content">
+            <h5>Kashmir</h5>
+            <p> The Scenic beauty and rich culture.</p>
+          </div>
+
+        </div>
+
+        <div class="left-boxes">
+          <div class="hotel-card">
+            <img src="assets/images/bali.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Bali</h5>
+              <p>Land of the gods and tropical paradise.</p>
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <img src="assets/images/shimla.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Shimla</h5>
+              <p> The hill station and its colonial architecture.</p>
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <img src="assets/images/hydrabad.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Hyderabad</h5>
+              <p> The historic city.</p>
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <img src="assets/images/phuket.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Phuket</h5>
+              <p> The beautiful island.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="destination-a">
+        <div class="left-boxes">
+          <div class="hotel-card">
+            <img src="assets/images/dubai.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Dubai</h5>
+              <p> The vibrant city and its rich culture.</p>
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <img src="assets/images/amasterdam.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Amsterdam</h5>
+              <p> The City of Light.</p>
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <img src="assets/images/ooty.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Ooty</h5>
+              <p>Cool mountain air, warm tea, and a quieter mind.</p>
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <img src="assets/images/manali.png" alt="Hotel 1">
+            <div class="hotel-card-content">
+              <h5>Manali</h5>
+              <p> Lost in the mountains, found in Manali..</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="right-box hotel-card">
+          <img src="assets/images/langkawi.png" alt="Hotel 1">
+          <div class="hotel-card-content">
+            <h5>Langkawi</h5>
+            <p> Where ancient rainforest meets calm turquoise sea—and time slows right down..</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <hr class="first-hr">
+
+    <!-- ================= FEATURED STAYS ================= -->
+    <section class="home-section">
+      <div class="section-heading">
+        <span class="section-tag">Handpicked For You</span>
+        <h2>Featured Stays</h2>
+        <p>Our top-rated hotels, handpicked by our travel experts.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="hotel-list-card" data-hotel="grand-paris">
+            <div class="hotel-image">
+              <img src="assets/images/hotel-grand-paris.png" alt="The Grand Paris Hotel">
+              <span class="hotel-badge">Luxury</span>
+            </div>
+            <div class="hotel-info">
+              <div class="hotel-rating">★ 4.8</div>
+              <h3>The Grand Paris Hotel</h3>
+              <p><i class="bi bi-geo-alt"></i> Paris, France</p>
+              <div class="hotel-price"><strong>₹12,500</strong> / night</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="hotel-list-card" data-hotel="royal-palm">
+            <div class="hotel-image">
+              <img src="assets/images/royal-palm-hotel.png" alt="Royal Palm Resort">
+              <span class="hotel-badge">Popular</span>
+            </div>
+            <div class="hotel-info">
+              <div class="hotel-rating">★ 4.9</div>
+              <h3>Royal Palm Resort</h3>
+              <p><i class="bi bi-geo-alt"></i> Dubai, UAE</p>
+              <div class="hotel-price"><strong>₹15,000</strong> / night</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="hotel-list-card" data-hotel="tropical-paradise">
+            <div class="hotel-image">
+              <img src="assets/images/tropical-paradise-villa.png" alt="Tropical Paradise Villa">
+              <span class="hotel-badge">Villa</span>
+            </div>
+            <div class="hotel-info">
+              <div class="hotel-rating">★ 4.7</div>
+              <h3>Tropical Paradise Villa</h3>
+              <p><i class="bi bi-geo-alt"></i> Bali, Indonesia</p>
+              <div class="hotel-price"><strong>₹9,800</strong> / night</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="hotel-list-card" data-hotel="ocean-pearl">
+            <div class="hotel-image">
+              <img src="assets/images/ocean-pearl-resort.png" alt="Ocean Pearl Resort">
+              <span class="hotel-badge">Beach</span>
+            </div>
+            <div class="hotel-info">
+              <div class="hotel-rating">★ 4.6</div>
+              <h3>Ocean Pearl Resort</h3>
+              <p><i class="bi bi-geo-alt"></i> Maldives</p>
+              <div class="hotel-price"><strong>₹18,200</strong> / night</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="hotels.html" class="btn view-all-btn">View All Hotels <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <!-- ================= WHY STAYEASY ================= -->
+    <section class="home-section why-section">
+      <div class="section-heading">
+        <span class="section-tag">Why StayEasy</span>
+        <h2>Book With Confidence</h2>
+        <p>The details that make your trip effortless.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-shield-check"></i></div>
+            <h4>Secure Booking</h4>
+            <p>Your payment and personal details are always protected.</p>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-tags"></i></div>
+            <h4>Best Price Promise</h4>
+            <p>Find a lower price elsewhere? We'll match it.</p>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-headset"></i></div>
+            <h4>24/7 Support</h4>
+            <p>Real humans ready to help, anytime you need them.</p>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-arrow-counterclockwise"></i></div>
+            <h4>Free Cancellation</h4>
+            <p>Flexible plans on most hotels — change anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="home-section">
+      <div class="section-heading">
+        <span class="section-tag">Loved By Travelers</span>
+        <h2>What Our Guests Say</h2>
+        <p>Real stories from real journeys.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>"Booked our Maldives honeymoon in under five minutes. The whole process was smooth and the hotel was even better than the photos."</p>
+            <div class="testimonial-author">
+              <div class="t-avatar">P</div>
+              <div>
+                <strong>Priya & Arjun</strong>
+                <span>Mumbai</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>"The destination pages gave me everything I needed — best time to visit, top attractions, and hotels I could actually afford. Brilliant."</p>
+            <div class="testimonial-author">
+              <div class="t-avatar">R</div>
+              <div>
+                <strong>Rahul Sharma</strong>
+                <span>Delhi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★☆</div>
+            <p>"Great prices and the booking summary made it easy to compare options. Customer support replied within minutes when I had a question."</p>
+            <div class="testimonial-author">
+              <div class="t-avatar">S</div>
+              <div>
+                <strong>Sara Khan</strong>
+                <span>Dubai</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="home-cta">
+      <div class="container text-center">
+        <h2>Ready For Your Next Adventure?</h2>
+        <p>Join thousands of travelers who book smarter with StayEasy.</p>
+        <a href="hotels.html" class="btn cta-btn">Start Exploring <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <div class="faq" id="faq">
+      <div class="faq-heading">
+        <h4>Frequently Asked Questions(FAQ)</h4>
+        <hr>
+      </div>
+      <div class="accordion" id="accordionExample" style="margin-top: 50px;">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+              aria-expanded="true" aria-controls="collapseOne">
+              1. How do I find and book the perfect hotel for my trip?
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Finding your ideal hotel is simple with StayEasy. Just enter your destination, select your check-in and
+              check-out dates, and choose the number of guests. Browse available hotels, compare their prices, explore
+              facilities, and select the one that best matches your travel needs and budget.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              2. What is the cancellation policy for hotel bookings?
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Our cancellation policy varies by hotel and booking type. Generally, you can cancel your booking up to 24
+              hours before your scheduled arrival time without any charges. For more details, please refer to the
+              specific hotel's terms and conditions or contact our customer support team.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              3. How can I get a refund for my hotel booking?
+            </button>
+          </h2>
+
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Refunds are processed according to the hotel's cancellation policy and the terms of your booking. If you
+              are eligible for a refund, it will be credited to your original payment method within 5-7 business days
+              after the cancellation is confirmed.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row gy-4">
+
+        <!-- Brand Section -->
+        <div class="col-lg-4 col-md-6">
+          <h2 class="footer-logo">StayEasy<span>.</span></h2>
+
+          <p class="footer-description">
+            Find your perfect stay, explore new destinations
+            and make every journey memorable with StayEasy.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="hotels.html">Hotels</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="col-lg-3 col-md-6">
+          <h5>Support</h5>
+          <ul class="footer-links">
+            <li><a href="index.html#faq">FAQs</a></li>
+            <li><a href="bookings.html">My Bookings</a></li>
+            <li><a href="policies.html#cancellation">Cancellation Policy</a></li>
+            <li><a href="contact.html">Help Center</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-lg-3 col-md-6">
+          <h5>Contact Us</h5>
+
+          <ul class="footer-links">
+            <li>
+              <i class="bi bi-envelope"></i>
+              <a href="mailto:support@stayeasy.com">support@stayeasy.com</a>
+            </li>
+
+            <li>
+              <i class="bi bi-telephone"></i>
+              <a href="tel:+919876543210">+91 98765 43210</a>
+            </li>
+          </ul>
+
+          <div class="social-icons">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-newsletter">
+        <div class="row align-items-center gy-3">
+          <div class="col-lg-5">
+            <h5>Stay in the Loop</h5>
+            <p>Get exclusive deals and travel inspiration delivered to your inbox.</p>
+          </div>
+          <div class="col-lg-7">
+            <form class="newsletter-form" novalidate>
+              <div class="input-group">
+                <input type="email" class="form-control" placeholder="Enter your email address" required>
+                <button class="btn newsletter-btn" type="submit">Subscribe</button>
+              </div>
+              <div class="newsletter-msg"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-line">
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>© 2026 StayEasy. All Rights Reserved.</p>
+
+        <div>
+          <a href="policies.html#privacy">Privacy Policy</a>
+          <span>|</span>
+          <a href="policies.html#terms">Terms & Conditions</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Sign In Modal -->
+  <div class="modal fade" id="signInModal" tabindex="-1" aria-labelledby="signInModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="signInModalLabel">Sign In to StayEasy</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label for="signinEmail" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="signinEmail" placeholder="you@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="signinPassword" class="form-label">Password</label>
+              <input type="password" class="form-control" id="signinPassword" placeholder="Password" required>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Sign In</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+
+  <script src="./assets/js/script.js"></script>
+    <script src="assets/js/footer.js"></script>
+</body>
+
+</html>

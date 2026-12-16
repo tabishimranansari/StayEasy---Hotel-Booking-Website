@@ -1,0 +1,470 @@
+/* ================= HERO ================= */
+
+.dest-hero {
+    min-height: 420px;
+
+    background:
+        linear-gradient(rgba(16, 25, 21, 0.45), rgba(16, 25, 21, 0.75)),
+        var(--dest-hero-image, none);
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+    color: white;
+}
+
+.hero-tag {
+    color: var(--gold-pale);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.dest-hero h1 {
+    font-size: 52px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.dest-hero p {
+    color: var(--line-soft);
+    font-size: 17px;
+    max-width: 650px;
+}
+
+
+/* ================= QUICK INFO ================= */
+
+.dest-info {
+    margin-top: -40px;
+    position: relative;
+    z-index: 2;
+}
+
+.info-tile {
+    background: white;
+    border: 1px solid var(--line-soft);
+    border-radius: 14px;
+    padding: 22px 20px;
+    text-align: center;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.info-tile:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.info-tile i {
+    font-size: 30px;
+    color: var(--gold);
+}
+
+.info-tile h4 {
+    color: var(--espresso);
+    font-size: 15px;
+    font-weight: 700;
+    margin: 10px 0 6px;
+}
+
+.info-tile p {
+    color: var(--muted-2);
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* ================= ABOUT ================= */
+
+.dest-about {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.section-tag {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.dest-about h2 {
+    color: var(--espresso);
+    font-size: 34px;
+    font-weight: 700;
+    margin: 10px 0 20px;
+}
+
+.dest-about p {
+    color: var(--muted-2);
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.about-image {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ================= SECTION HEADINGS ================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--espresso);
+    font-size: 32px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--muted-2);
+    font-size: 15px;
+}
+
+.section-divider {
+    border: 4px solid var(--gold);
+    width: 60px;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+
+/* ================= ATTRACTIONS ================= */
+
+.dest-attractions {
+    background: var(--ivory);
+    padding: 80px 0;
+}
+
+.attraction-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    height: 100%;
+    border: 1px solid var(--line-soft);
+    transition: 0.3s;
+}
+
+.attraction-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.1);
+}
+
+.attraction-icon {
+    height: 140px;
+    background: linear-gradient(135deg, var(--espresso), #2A3F5F);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-light);
+    font-size: 45px;
+}
+
+.attraction-card .card-body {
+    padding: 20px;
+}
+
+.attraction-card h5 {
+    color: var(--espresso);
+    font-weight: 700;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.attraction-card p {
+    color: var(--muted-2);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* ================= ACTIVITIES ================= */
+
+.dest-activities {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.activity-card {
+    background: white;
+    border: 1px solid var(--line-soft);
+    border-radius: 14px;
+    padding: 28px 22px;
+    height: 100%;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.activity-card:hover {
+    background: var(--espresso);
+    transform: translateY(-5px);
+}
+
+.activity-card i {
+    font-size: 36px;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 15px;
+}
+
+.activity-card h5 {
+    color: var(--espresso);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.activity-card p {
+    color: var(--muted-2);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.activity-card:hover h5,
+.activity-card:hover p {
+    color: white;
+}
+
+
+/* ================= HOTELS ================= */
+
+.dest-hotels {
+    padding-bottom: 80px;
+}
+
+.hotel-list-card {
+    border-radius: 13px;
+    overflow: hidden;
+    background: white;
+    border: 1px solid var(--line-soft);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.hotel-list-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hotel-image {
+    height: 190px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hotel-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.hotel-list-card:hover .hotel-image img {
+    transform: scale(1.06);
+}
+
+.hotel-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--gold-light);
+    color: var(--espresso);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.hotel-info {
+    padding: 17px;
+}
+
+.hotel-rating {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.hotel-info h3 {
+    color: var(--espresso);
+    font-size: 17px;
+    font-weight: 700;
+    min-height: 42px;
+}
+
+.hotel-info p {
+    color: var(--muted-2);
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.hotel-info p i {
+    color: var(--gold);
+}
+
+.hotel-price {
+    border-top: 1px solid var(--line-soft);
+    padding-top: 12px;
+    color: var(--muted-2);
+    font-size: 13px;
+}
+
+.hotel-price strong {
+    color: var(--espresso);
+    font-size: 18px;
+}
+
+.book-btn {
+    display: block;
+    width: 100%;
+    background: var(--espresso);
+    color: white;
+    border: none;
+    padding: 11px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 12px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    background: var(--gold);
+    color: var(--espresso);
+}
+
+
+/* ================= CTA ================= */
+
+.dest-cta {
+    background: var(--espresso);
+    text-align: center;
+    color: white;
+    padding: 55px 20px;
+    border-radius: 16px;
+    margin-bottom: 80px;
+}
+
+.dest-cta h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.dest-cta p {
+    color: var(--taupe);
+    margin: 15px 0 25px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--espresso);
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: white;
+    color: var(--espresso);
+}
+
+
+/* ================= NOT FOUND ================= */
+
+.dest-not-found {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.dest-not-found h2 {
+    color: var(--espresso);
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+    .about-image {
+        height: 320px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .dest-hero {
+        min-height: 320px;
+        padding: 50px 0;
+    }
+
+    .dest-hero h1 {
+        font-size: 36px;
+    }
+
+    .dest-hero p {
+        font-size: 14px;
+    }
+
+    .dest-info {
+        margin-top: -30px;
+    }
+
+    .dest-about {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .dest-about h2 {
+        font-size: 27px;
+    }
+
+    .about-image {
+        height: 240px;
+    }
+
+    .dest-attractions,
+    .dest-activities {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .dest-cta {
+        margin-bottom: 50px;
+    }
+
+    .dest-cta h2 {
+        font-size: 25px;
+    }
+}

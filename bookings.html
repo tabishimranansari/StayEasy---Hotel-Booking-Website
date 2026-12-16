@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings | StayEasy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/styles/style.css">
+    <link rel="stylesheet" href="assets/styles/bookings.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand logo" href="index.html">
+                StayEasy<span>.</span>
+            </a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse nav-neghbour" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                    <a class="nav-link" href="hotels.html">Hotels</a>
+                    <a class="nav-link" href="about.html">About Us</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a class="nav-link" href="bookings.html">My Bookings</a>
+                    <a class="btn btn-light" href="signin.html">Sign In</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="bookings-hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>My Bookings</h1>
+            <p>Your trips, all in one place</p>
+        </div>
+    </section>
+
+    <!-- Bookings list -->
+    <section class="bookings-section">
+        <div class="container">
+
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+
+                    <div class="bookings-toolbar" id="bookingsToolbar" style="display:none;">
+                        <span class="booking-count" id="bookingCount"></span>
+                        <button class="clear-all-btn" id="clearAllBtn" type="button">
+                            <i class="bi bi-trash3"></i> Delete All
+                        </button>
+                    </div>
+
+                    <div id="bookingsList">
+                        <!-- Rendered by bookings.js -->
+                    </div>
+
+                    <div id="emptyState" class="empty-state" style="display:none;">
+                        <i class="bi bi-journal-x"></i>
+                        <h3>No bookings yet</h3>
+                        <p>When you book a hotel, your trips will appear here.</p>
+                        <a href="hotels.html" class="btn explore-btn">Explore Hotels</a>
+                    </div>
+
+                    <p class="demo-note">
+                        <i class="bi bi-info-circle"></i>
+                        Demo site — bookings are stored in your browser only.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Brand Section -->
+                <div class="col-lg-4 col-md-6">
+                    <h2 class="footer-logo">StayEasy<span>.</span></h2>
+                    <p class="footer-description">
+                        Find your perfect stay, explore new destinations
+                        and make every journey memorable with StayEasy.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="hotels.html">Hotels</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html#faq">FAQs</a></li>
+                        <li><a href="bookings.html">My Bookings</a></li>
+                        <li><a href="policies.html#cancellation">Cancellation Policy</a></li>
+                        <li><a href="contact.html">Help Center</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Contact Us</h5>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-envelope"></i> <a href="mailto:support@stayeasy.com">support@stayeasy.com</a></li>
+                        <li><i class="bi bi-telephone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+                    </ul>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-newsletter">
+                <div class="row align-items-center gy-3">
+                    <div class="col-lg-5">
+                        <h5>Stay in the Loop</h5>
+                        <p>Get exclusive deals and travel inspiration delivered to your inbox.</p>
+                    </div>
+                    <div class="col-lg-7">
+                        <form class="newsletter-form" novalidate>
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Enter your email address" required>
+                                <button class="btn newsletter-btn" type="submit">Subscribe</button>
+                            </div>
+                            <div class="newsletter-msg"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-line">
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 StayEasy. All rights reserved.</p>
+                <div>
+                    <a href="policies.html#privacy">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="policies.html#terms">Terms & Conditions</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <script src="./assets/js/bookings.js"></script>
+    <script src="assets/js/footer.js"></script>
+</body>
+
+</html>

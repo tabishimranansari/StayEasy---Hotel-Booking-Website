@@ -1,0 +1,457 @@
+/* COMMON */
+
+.section-tag {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: var(--espresso);
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+
+/* HERO */
+
+.about-hero {
+    min-height: 350px;
+
+    background:
+        linear-gradient(rgba(16, 25, 21, 0.6),
+        rgba(16, 25, 21, 0.65)),
+        url("../images/hotel-banner.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.about-hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.about-hero p {
+    font-size: 17px;
+}
+
+
+/* WHO WE ARE */
+
+.who-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.who-image {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.who-section h2 {
+    color: var(--espresso);
+    font-size: 34px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.who-section p {
+    color: var(--muted-2);
+    line-height: 1.8;
+}
+
+
+/* STATS */
+
+.stats-section {
+    background: var(--espresso);
+    padding: 50px 0;
+    margin-top: -60px;
+    position: relative;
+    z-index: 2;
+    border-radius: 18px;
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stat-item h3 {
+    color: var(--gold-light);
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.stat-item p {
+    color: var(--taupe);
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* HOW IT WORKS */
+
+.how-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.how-card {
+    text-align: center;
+    padding: 35px 20px;
+    border: 1px solid var(--line-soft);
+    border-radius: 14px;
+    height: 100%;
+    position: relative;
+    transition: 0.3s;
+}
+
+.how-card:hover {
+    background: var(--espresso);
+    transform: translateY(-5px);
+}
+
+.how-number {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--espresso);
+    font-weight: 800;
+    font-size: 14px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.how-card i {
+    font-size: 40px;
+    color: var(--gold);
+    margin-top: 15px;
+}
+
+.how-card h4 {
+    color: var(--espresso);
+    font-size: 19px;
+    font-weight: 700;
+    margin: 15px 0 10px;
+}
+
+.how-card p {
+    color: var(--muted-2);
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.how-card:hover h4,
+.how-card:hover p {
+    color: white;
+}
+
+
+/* TESTIMONIALS */
+
+.testimonials-section {
+    padding-bottom: 80px;
+}
+
+.testimonial-card {
+    background: white;
+    border: 1px solid var(--line-soft);
+    border-radius: 14px;
+    padding: 28px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.testimonial-card .stars {
+    color: var(--gold-light);
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.testimonial-card > p {
+    color: var(--ink-2);
+    font-size: 14px;
+    line-height: 1.8;
+    flex: 1;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line-soft);
+}
+
+.author-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--espresso);
+    color: var(--gold-light);
+    font-weight: 700;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.testimonial-author h5 {
+    color: var(--espresso);
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.testimonial-author span {
+    color: var(--faint);
+    font-size: 12px;
+}
+
+
+/* MISSION AND VISION */
+
+.mission-section {
+    background: var(--ivory);
+    padding: 70px 0;
+}
+
+.mission-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.mission-card i {
+    font-size: 35px;
+    color: var(--gold);
+}
+
+.mission-card h3 {
+    color: var(--espresso);
+    font-size: 22px;
+    margin: 15px 0;
+    font-weight: 700;
+}
+
+.mission-card p {
+    color: var(--muted-2);
+    line-height: 1.7;
+}
+
+
+/* WHY CHOOSE US */
+
+.why-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.why-card {
+    text-align: center;
+    padding: 30px 18px;
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    background: var(--espresso);
+    transform: translateY(-5px);
+}
+
+.why-card i {
+    font-size: 35px;
+    color: var(--gold);
+}
+
+.why-card h4 {
+    color: var(--espresso);
+    font-size: 18px;
+    font-weight: 700;
+    margin: 15px 0 10px;
+}
+
+.why-card p {
+    color: var(--muted-2);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.why-card:hover h4,
+.why-card:hover p {
+    color: white;
+}
+
+
+/* OUR VALUES */
+
+.values-section {
+    background: var(--ivory);
+    padding: 70px 0;
+}
+
+.value-card {
+    text-align: center;
+    padding: 25px 12px;
+}
+
+.value-card i {
+    font-size: 35px;
+    color: var(--gold);
+}
+
+.value-card h4 {
+    color: var(--espresso);
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.value-card p {
+    color: var(--muted-2);
+    font-size: 14px;
+}
+
+
+/* CTA */
+
+.about-cta {
+    background: var(--espresso);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+    border-radius: 18px;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.about-cta h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.about-cta p {
+    color: var(--taupe);
+    margin: 15px 0 25px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--espresso);
+    padding: 12px 28px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: white;
+    color: var(--espresso);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        height: 280px;
+    }
+
+    .about-hero h1 {
+        font-size: 34px;
+    }
+
+    .who-section {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .who-image {
+        height: 280px;
+    }
+
+    .who-section h2 {
+        font-size: 28px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .stats-section {
+        width: 92%;
+        margin-top: -40px;
+        padding: 35px 0;
+    }
+
+    .stat-item h3 {
+        font-size: 26px;
+    }
+
+    .how-section,
+    .testimonials-section {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .how-card {
+        padding: 30px 15px;
+    }
+
+    .about-cta h2 {
+        font-size: 25px;
+    }
+}
+
+.section-divider {
+    border: none;
+    border-top: 4px solid var(--gold);
+    background-color: transparent;
+    width: 60px;
+    margin: 10px auto;
+}

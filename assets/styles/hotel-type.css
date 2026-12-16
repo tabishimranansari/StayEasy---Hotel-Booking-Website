@@ -1,0 +1,353 @@
+/* ================= HERO ================= */
+
+.type-hero {
+    min-height: 380px;
+
+    background:
+        linear-gradient(rgba(16, 25, 21, 0.55), rgba(16, 25, 21, 0.7)),
+        var(--type-hero-image, none);
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+    color: white;
+}
+
+.hero-tag {
+    color: var(--gold-pale);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.type-hero h1 {
+    font-size: 46px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.type-hero p {
+    color: var(--line-soft);
+    font-size: 17px;
+    max-width: 600px;
+}
+
+
+/* ================= CATEGORY INFO ================= */
+
+.type-info {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.type-info h2 {
+    color: var(--espresso);
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.type-info p {
+    color: var(--muted-2);
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.type-image {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.features-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.feature-chip {
+    background: var(--ivory);
+    border: 1px solid var(--line-soft);
+    color: var(--espresso);
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.feature-chip i {
+    color: var(--gold);
+}
+
+.feature-chip:hover {
+    background: var(--espresso);
+    color: white;
+    border-color: var(--espresso);
+}
+
+.feature-chip:hover i {
+    color: var(--gold-light);
+}
+
+
+/* ================= HOTELS ================= */
+
+.type-hotels {
+    padding-bottom: 80px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--espresso);
+    font-size: 32px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--muted-2);
+    font-size: 15px;
+}
+
+/* Hotel card is styled by hotels.css (.hotel-list-card).
+   Add a View Details button here. */
+.view-btn {
+    display: block;
+    width: 100%;
+    background: transparent;
+    color: var(--espresso);
+    border: 1.5px solid var(--espresso);
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 12px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.view-btn:hover {
+    background: var(--espresso);
+    color: white;
+}
+
+.card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.card-actions .view-btn {
+    flex: 1;
+    margin-top: 0;
+}
+
+.book-btn-small {
+    flex: 1;
+    background: var(--gold);
+    color: var(--espresso);
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.book-btn-small:hover {
+    background: var(--gold-deep);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+
+/* ================= OTHER TYPES ================= */
+
+.other-types {
+    background: var(--ivory);
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.other-type-card {
+    position: relative;
+    height: 220px;
+    border-radius: 14px;
+    overflow: hidden;
+    cursor: pointer;
+    display: block;
+    text-decoration: none;
+}
+
+.other-type-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.other-type-card:hover img {
+    transform: scale(1.08);
+}
+
+.other-type-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent 70%);
+}
+
+.other-type-card .type-label {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    z-index: 1;
+    color: white;
+}
+
+.other-type-card .type-label h5 {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0 0 4px;
+}
+
+.other-type-card .type-label span {
+    font-size: 12px;
+    color: var(--gold-pale);
+    font-weight: 600;
+}
+
+
+/* ================= CTA ================= */
+
+.type-cta {
+    background: var(--espresso);
+    text-align: center;
+    color: white;
+    padding: 55px 20px;
+    border-radius: 16px;
+    margin-bottom: 80px;
+}
+
+.type-cta h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.type-cta p {
+    color: var(--taupe);
+    margin: 15px 0 25px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--espresso);
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: white;
+    color: var(--espresso);
+}
+
+
+/* ================= NOT FOUND ================= */
+
+.type-not-found {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.type-not-found h2 {
+    color: var(--espresso);
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+    .type-image {
+        height: 280px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .type-hero {
+        min-height: 300px;
+        padding: 45px 0;
+    }
+
+    .type-hero h1 {
+        font-size: 34px;
+    }
+
+    .type-hero p {
+        font-size: 14px;
+    }
+
+    .type-info {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .type-info h2 {
+        font-size: 25px;
+    }
+
+    .type-image {
+        height: 220px;
+    }
+
+    .type-hotels {
+        padding-bottom: 55px;
+    }
+
+    .other-types {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .type-cta {
+        margin-bottom: 50px;
+    }
+
+    .type-cta h2 {
+        font-size: 25px;
+    }
+}

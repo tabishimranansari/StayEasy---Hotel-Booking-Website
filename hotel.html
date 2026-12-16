@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel | StayEasy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/styles/style.css">
+    <link rel="stylesheet" href="assets/styles/hotel-detail.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark ">
+        <div class="container-fluid">
+            <a class="navbar-brand logo" href="index.html">
+                StayEasy<span>.</span>
+            </a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+
+            <div class="collapse navbar-collapse nav-neghbour" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                    <a class="nav-link" href="hotels.html">Hotels</a>
+                    <a class="nav-link" href="about.html">About Us</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a class="nav-link" href="bookings.html">My Bookings</a>
+                    <a class="btn btn-light" href="signin.html">Sign In</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ================= HOTEL HEADER ================= -->
+    <section class="hotel-header container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+                <span class="hero-tag" id="hotelBadge">Hotel</span>
+                <h1 id="hotelName">Loading...</h1>
+                <p class="hotel-location" id="hotelLocation"></p>
+                <div class="hotel-meta">
+                    <span class="rating-badge" id="hotelRating"></span>
+                    <span class="reviews-count" id="hotelReviews"></span>
+                </div>
+                <div class="type-links" id="typeLinks"></div>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+                <div class="price-box">
+                    <span class="price-label">Starting from</span>
+                    <strong id="hotelPrice"></strong>
+                    <span class="price-unit">/ night</span>
+                </div>
+                <a href="booking.html" class="book-now-btn" id="bookNowBtn">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= GALLERY ================= -->
+    <section class="hotel-gallery container">
+        <div class="main-image">
+            <img id="mainImage" src="" alt="Hotel">
+        </div>
+        <div class="thumbnail-row" id="thumbnailRow"></div>
+    </section>
+
+
+    <!-- ================= OVERVIEW ================= -->
+    <section class="hotel-overview container">
+        <div class="row g-5">
+            <div class="col-lg-8">
+                <h2>About This Hotel</h2>
+                <p id="hotelDesc"></p>
+
+                <h3 class="sub-heading">Check-in & Check-out</h3>
+                <div class="checkin-box">
+                    <div class="checkin-item">
+                        <i class="bi bi-box-arrow-in-right"></i>
+                        <div>
+                            <strong>Check-in</strong>
+                            <span id="checkinTime"></span>
+                        </div>
+                    </div>
+                    <div class="checkin-item">
+                        <i class="bi bi-box-arrow-right"></i>
+                        <div>
+                            <strong>Check-out</strong>
+                            <span id="checkoutTime"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="sub-heading">Rooms & Rates</h3>
+                <div class="table-responsive">
+                    <table class="table rooms-table">
+                        <thead>
+                            <tr>
+                                <th>Room Type</th>
+                                <th>Capacity</th>
+                                <th>Description</th>
+                                <th>Price / Night</th>
+                            </tr>
+                        </thead>
+                        <tbody id="roomsTable"></tbody>
+                    </table>
+                </div>
+
+                <h3 class="sub-heading">Facilities & Amenities</h3>
+                <div class="facilities-grid" id="facilitiesGrid"></div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="booking-card">
+                    <h4>Book Your Stay</h4>
+                    <form id="quickBookForm">
+                        <div class="mb-3">
+                            <label class="form-label">Check-in</label>
+                            <input type="date" class="form-control" id="qbCheckin" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Check-out</label>
+                            <input type="date" class="form-control" id="qbCheckout" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Guests</label>
+                            <select class="form-select" id="qbGuests">
+                                <option>1 Guest</option>
+                                <option selected>2 Guests</option>
+                                <option>3 Guests</option>
+                                <option>4 Guests</option>
+                                <option>5+ Guests</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="book-now-btn w-100">Book Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="hotel-reviews container">
+        <h2>Guest Reviews</h2>
+        <div class="overall-rating">
+            <div class="big-rating" id="overallRating"></div>
+            <div>
+                <div class="stars" id="overallStars"></div>
+                <p class="text-muted" id="overallReviews"></p>
+            </div>
+        </div>
+        <div class="row g-4" id="reviewsGrid"></div>
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+    <section class="hotel-cta container">
+        <h2>Ready to Book?</h2>
+        <p>Reserve your stay at <span id="ctaHotelName"></span> today.</p>
+        <a href="booking.html" class="cta-btn" id="ctaBookBtn">Book Now</a>
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6">
+                    <h2 class="footer-logo">StayEasy<span>.</span></h2>
+                    <p class="footer-description">
+                        Find your perfect stay, explore new destinations
+                        and make every journey memorable with StayEasy.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="hotels.html">Hotels</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html#faq">FAQs</a></li>
+                        <li><a href="bookings.html">My Bookings</a></li>
+                        <li><a href="policies.html#cancellation">Cancellation Policy</a></li>
+                        <li><a href="contact.html">Help Center</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Contact Us</h5>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-envelope"></i> <a href="mailto:support@stayeasy.com">support@stayeasy.com</a></li>
+                        <li><i class="bi bi-telephone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+                    </ul>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-newsletter">
+        <div class="row align-items-center gy-3">
+          <div class="col-lg-5">
+            <h5>Stay in the Loop</h5>
+            <p>Get exclusive deals and travel inspiration delivered to your inbox.</p>
+          </div>
+          <div class="col-lg-7">
+            <form class="newsletter-form" novalidate>
+              <div class="input-group">
+                <input type="email" class="form-control" placeholder="Enter your email address" required>
+                <button class="btn newsletter-btn" type="submit">Subscribe</button>
+              </div>
+              <div class="newsletter-msg"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-line">
+            <div class="footer-bottom">
+                <p>© 2026 StayEasy. All Rights Reserved.</p>
+                <div>
+                    <a href="policies.html#privacy">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="policies.html#terms">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Sign In Modal -->
+    <div class="modal fade" id="signInModal" tabindex="-1" aria-labelledby="signInModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="signInModalLabel">Sign In to StayEasy</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="signinEmail" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="signinEmail" placeholder="you@example.com"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signinPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="signinPassword" placeholder="Password"
+                                required>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Sign In</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+
+    <script src="./assets/js/hotels-data.js"></script>
+    <script src="./assets/js/destinations.js"></script>
+    <script src="./assets/js/dest-hotels.js"></script>
+    <script src="./assets/js/hotel-detail.js"></script>
+    <script src="assets/js/footer.js"></script>
+</body>
+
+</html>

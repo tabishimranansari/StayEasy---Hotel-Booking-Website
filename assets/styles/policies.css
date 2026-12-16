@@ -1,0 +1,103 @@
+/* Policies page */
+
+.policies-hero {
+    position: relative;
+    height: 300px;
+    background-image: linear-gradient(rgba(16, 25, 21, 0.7), rgba(16, 25, 21, 0.7)),
+        url("../images/hotel-banner.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #fff;
+    font-size: 2.6rem;
+    font-weight: 700;
+}
+
+.hero-content p {
+    color: var(--gold-soft);
+    font-size: 1.05rem;
+}
+
+.policies-section {
+    padding: 70px 0 90px;
+    background-color: var(--ivory);
+}
+
+.policy-block {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 36px 40px;
+    margin-bottom: 28px;
+    scroll-margin-top: 90px;
+    box-shadow: 0 2px 12px rgba(16, 25, 21, 0.05);
+}
+
+.policy-block h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: var(--espresso);
+    font-size: 1.6rem;
+    margin-bottom: 14px;
+}
+
+.policy-block h2 i {
+    color: var(--gold);
+    margin-right: 8px;
+}
+
+.policy-block p {
+    color: var(--ink);
+    line-height: 1.8;
+}
+
+.policy-block ul {
+    padding-left: 0;
+    list-style: none;
+    margin: 16px 0;
+}
+
+.policy-block li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 12px;
+    color: var(--ink);
+    line-height: 1.7;
+}
+
+.policy-block li::before {
+    content: "\F26B";
+    font-family: "bootstrap-icons";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--gold);
+    font-size: .85rem;
+}
+
+.policy-block .note {
+    font-size: .85rem;
+    color: var(--muted);
+    font-style: italic;
+    border-top: 1px dashed var(--line);
+    padding-top: 14px;
+    margin-top: 18px;
+}
+
+@media (max-width: 767px) {
+    .policies-hero {
+        height: 240px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .policy-block {
+        padding: 26px 22px;
+    }
+}
